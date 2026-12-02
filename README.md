@@ -1,6 +1,6 @@
 <h1 align="center"><b>Hola, soy Eduardo </b><img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="35"></h1>
 
-<h2> Sobre mi:
+# Sobre mi:
 
 <a Soy estudiante de  **SMR**, actualmente me encuentro a mitad de mis estudios.  
 Estoy ampliando mis conocimientos en **programacion e IA**, tambien realizo proyectos como **desarrollador de software independiente y videojuegos**.  
@@ -8,5 +8,5 @@ Me apasiona aprender y crear soluciones.
 
 Contáctame en: <a href="epcz.2008@gmail.com">epcz.2008@gmail.com</a>  
 
-<h2> Aprendiendo:
+<h2> Aprendiendo: <img src = "https://media2.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif?cid=ecf05e47a0n3gi1bfqntqmob8g9aid1oyj2wr3ds3mg700bl&rid=giphy.gif" width = 32px> </h2>
 <a href= https://github.com/Aditya664?tab=repositories&q=&type=&language=python&sort= > <img width ='32px' src 
