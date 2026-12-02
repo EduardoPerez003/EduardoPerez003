@@ -7,3 +7,6 @@ Estoy ampliando mis conocimientos en **programacion e IA**, tambien realizo proy
 Me apasiona aprender y crear soluciones.  
 
 Contáctame en: <a href="epcz.2008@gmail.com">epcz.2008@gmail.com</a>  
+
+<h2> Aprendiendo
+<a href= https://github.com/Aditya664?tab=repositories&q=&type=&language=python&sort= > <img width ='32px' src 
