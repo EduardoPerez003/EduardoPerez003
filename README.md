@@ -1,6 +1,6 @@
 <h1 align="center"><b>Hola, soy Eduardo </b><img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="35"></h1>
 
-## Sobre mi:
+<h2> Sobre mi: </h2>
 
 <a Soy estudiante de  **SMR**, actualmente me encuentro a mitad de mis estudios.  
 Estoy ampliando mis conocimientos en **programacion e IA**, tambien realizo proyectos como **desarrollador de software independiente y videojuegos**.  
