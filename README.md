@@ -34,6 +34,7 @@ Me apasiona aprender y crear soluciones.
       </a>
     </td>
 
+   <tr>
     <td align="center" width="25%">
       <img src="./assets/proyecto3.png" width="220" height="130" alt="Proyecto 3">
       <br><br>
@@ -41,7 +42,8 @@ Me apasiona aprender y crear soluciones.
         <img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white">
       </a>
     </td>
-
+    
+   <tr>
     <td align="center" width="25%">
       <img src="./assets/proyecto4.png" width="220" height="130" alt="Proyecto 4">
       <br><br>
