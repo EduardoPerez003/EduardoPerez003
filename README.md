@@ -17,7 +17,7 @@ Contáctame en: <a href="epcz.2008@gmail.com">epcz.2008@gmail.com</a>
 <a href = 'https://www.github.com/Aditya664'> <img width = '32px' align= 'center' src="https://raw.githubusercontent.com/rahulbanerjee26/githubAboutMeGenerator/main/icons/github.svg"/></a>
 
 
-  <img src="https://skillicons.dev/icons?i=html,github,vscode" />
+  <img src="https://skillicons.dev/icons?i=html,github,vscode,python" />
 
 
 
