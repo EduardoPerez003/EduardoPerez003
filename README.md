@@ -2,7 +2,7 @@
 
 <h2> Sobre mi: </h2>
 
-<a Soy estudiante de  **SMR**, actualmente me encuentro a mitad de mis estudios.  
+Soy estudiante de  **SMR**, actualmente me encuentro a mitad de mis estudios.  
 Estoy ampliando mis conocimientos en **programacion e IA**, tambien realizo proyectos como **desarrollador de software independiente y videojuegos**.  
 Me apasiona aprender y crear soluciones.  
 
