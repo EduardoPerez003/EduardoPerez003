@@ -12,7 +12,7 @@ Contáctame en: <a href="epcz.2008@gmail.com">epcz.2008@gmail.com</a>
  <img src="https://skillicons.dev/icons?i=html,github,vscode,python" />
 
 <h2> Connect with me  </h2>
- <img src="https://skillicons.dev/icons?i=github,linkeding" />
+ <img src="https://skillicons.dev/icons?i=github,linkedin" />
 
 
 
