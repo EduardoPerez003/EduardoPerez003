@@ -28,7 +28,7 @@ Me apasiona aprender y crear soluciones.
     <td align="center" width="25%">
       <img src="./assets/proyecto2.png" width="220" height="130" alt="Proyecto 2">
       <br><br>
-      <a href="LINK_GITHUB_2">
+      <a href="https://github.com/EduardoPerez003/parachute-panic">
         <img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white">
       </a>
     </td>
@@ -36,7 +36,7 @@ Me apasiona aprender y crear soluciones.
     <td align="center" width="25%">
       <img src="./assets/proyecto3.png" width="220" height="130" alt="Proyecto 3">
       <br><br>
-      <a href="LINK_GITHUB_3">
+      <a href="https://github.com/EduardoPerez003/ojo-ascii">
         <img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white">
       </a>
     </td>
@@ -44,7 +44,7 @@ Me apasiona aprender y crear soluciones.
     <td align="center" width="25%">
       <img src="./assets/proyecto4.png" width="220" height="130" alt="Proyecto 4">
       <br><br>
-      <a href="LINK_GITHUB_4">
+      <a href="https://github.com/EduardoPerez003/calculadora">
         <img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white">
       </a>
     </td>
