@@ -15,7 +15,7 @@ Me apasiona aprender y crear soluciones.
  
 <h2>Algunos proyectos 👨</h2>
 
-<table>
+
   <tr>
     <td align="center" width="25%">
       <img src="./assets/proyecto1.png" width="220" height="130" alt="Proyecto 1">
@@ -49,7 +49,7 @@ Me apasiona aprender y crear soluciones.
       </a>
     </td>
   </tr>
-</table>
+
 
 
 <h2> 🌐 Contacta conmigo </h2>
