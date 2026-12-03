@@ -6,7 +6,6 @@
 Estoy ampliando mis conocimientos en **programacion e IA**, tambien realizo proyectos como **desarrollador de software independiente y videojuegos**.  
 Me apasiona aprender y crear soluciones.  
 
-Contáctame en: <a href="epcz.2008@gmail.com">epcz.2008@gmail.com</a>  
 
 <h2> 🎯 Aprendiendo: </h2>
  <img src="https://skillicons.dev/icons?i=python,anaconda,html,linux,vscode" />
