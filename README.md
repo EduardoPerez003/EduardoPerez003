@@ -22,7 +22,7 @@ Me apasiona aprender y crear soluciones.
  <a href="https://mail.google.com/mail/?view=cm&to=epcz.2008%40gmail.com">
     <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
-
+<h1 align="center"><b>Hola, soy Eduardo </b> 👨🏻‍💻
 
 
 
