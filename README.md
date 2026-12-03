@@ -25,8 +25,8 @@ Me apasiona aprender y crear soluciones.
       </a>
     </td>
 
-    <td
-   align="center" width="25%">
+   <tr> 
+    <td align="center" width="25%">
       <img src="./assets/proyecto2.png" width="220" height="130" alt="Proyecto 2">
       <br><br>
       <a href="https://github.com/EduardoPerez003/parachute-panic">
