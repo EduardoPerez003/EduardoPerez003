@@ -12,10 +12,10 @@ Contáctame en: <a href="epcz.2008@gmail.com">epcz.2008@gmail.com</a>
  <img src="https://skillicons.dev/icons?i=python,html,linux,vscode" />
 
 <h2> 🌐 Contacta conmigo </h2>
-   <a href="https://github.com/Aditya664">
+   <a href="https://github.com/EduardoPerez003">
     <img src="https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=white" />
   </a>
-  <a href="https://www.linkedin.com/in/aditya-deshmukh-ad0823/">
+  <a href="https://www.linkedin.com/in/eduardoperezcarrillo/">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
 
