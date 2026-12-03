@@ -1,6 +1,6 @@
 <h1 align="center"><b>Hola, soy Eduardo </b> 👨🏻‍💻
 
-<h2> Sobre mi: </h2> 😃
+<h2> Sobre mi: 😃 </h2> 
 
 Soy estudiante de  **SMR**, actualmente me encuentro a mitad de mis estudios.
 
