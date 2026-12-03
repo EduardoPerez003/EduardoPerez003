@@ -15,7 +15,7 @@ Me apasiona aprender y crear soluciones.
  
 <h2>Algunos proyectos 👨</h2>
 
-
+ <table>
   <tr>
     <td align="center" width="25%">
       <img src="./assets/proyecto1.png" width="220" height="130" alt="Proyecto 1">
@@ -25,7 +25,8 @@ Me apasiona aprender y crear soluciones.
       </a>
     </td>
 
-    <td align="center" width="25%">
+    <td
+   align="center" width="25%">
       <img src="./assets/proyecto2.png" width="220" height="130" alt="Proyecto 2">
       <br><br>
       <a href="https://github.com/EduardoPerez003/parachute-panic">
@@ -48,8 +49,8 @@ Me apasiona aprender y crear soluciones.
         <img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white">
       </a>
     </td>
-  </tr>
 
+<table>
 
 
 <h2> 🌐 Contacta conmigo </h2>
