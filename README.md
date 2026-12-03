@@ -1,6 +1,6 @@
 <h1 align="center"><b>Hola, soy Eduardo </b> 👨🏻‍💻
 
-<h2> Sobre mi: </h2>
+<h2> Sobre mi: </h2> 😃
 
 Soy estudiante de  **SMR**, actualmente me encuentro a mitad de mis estudios.
 
@@ -13,7 +13,7 @@ Me apasiona aprender y crear soluciones.
  <img src="https://skillicons.dev/icons?i=python,anaconda,html,linux,vscode" />
 
  
-<h2>Algunos proyectos 👨</h2>
+<h2>Algunos proyectos </h2> 💻
 
 
 
