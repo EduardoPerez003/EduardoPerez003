@@ -10,7 +10,7 @@ Me apasiona aprender y crear soluciones.
 
 
 <h2> 🎯 Aprendiendo: </h2>
- <img src="https://skillicons.dev/icons?i=python,anaconda,html,linux,vscode" />
+ <img src="https://skillicons.dev/icons?i=windows,python,anaconda,html,linux,vscode,apple" />
 
  
 <h2> 💻 Algunos proyectos:  </h2> 
