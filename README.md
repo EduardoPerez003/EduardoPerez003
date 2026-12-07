@@ -1,6 +1,5 @@
 <h1 align="center"><b>Eduardo Perez </b> 👨🏻‍💻
  
-<h2 align="center"><b>Construyo aplicaciones </h2> 
 
 <h2> 😃 Sobre mi: </h2> 
 
