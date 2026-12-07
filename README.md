@@ -1,4 +1,4 @@
-<h1 align="center"><b>Hola, soy Eduardo </b> 👨🏻‍💻
+<h1 align="center"><b>Eduardo Perez </b> 👨🏻‍💻
 
 <h2> 😃 Sobre mi: </h2> 
 
