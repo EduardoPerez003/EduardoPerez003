@@ -19,7 +19,7 @@ Me apasiona aprender y crear soluciones.
   <table border="0" cellpadding="0" cellspacing="0">
     <tr>
       <td align="center" style="padding: 10px 20px;">
-        <img src="./assets/proyecto1.png" width="220">
+        <img src="./assets/proyecto_1.png" width="220">
         <br><br>
         <a href="https://github.com/EduardoPerez003/portfolio">
           <img src="https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=white">
