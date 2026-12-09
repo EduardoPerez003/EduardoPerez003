@@ -5,7 +5,7 @@
 
 Soy estudiante de  **SMR**, actualmente me encuentro a mitad de mis estudios.
 
-Estoy ampliando mis conocimientos en **programacion e IA**, tambien realizo proyectos como **desarrollador de software y videojuegos independiente**.  
+Estoy ampliando mis conocimientos en **Programacion e IA**, tambien realizo proyectos como **desarrollador de software y videojuegos independiente**.  
 
 Me apasiona aprender y crear soluciones.  
 
