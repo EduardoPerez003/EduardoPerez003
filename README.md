@@ -18,10 +18,10 @@ Me apasiona aprender y crear soluciones.
 <div align="center">
 
   <a href="https://github.com/EduardoPerez003/portfolio">
-    <img src="./assets/proyecto_1.png" width="220">
+    <img src="./assets/proyecto.png" width="220">
   </a>&nbsp;&nbsp;
   <a href="https://github.com/EduardoPerez003/Shaker.IA">
-    <img src="./assets/proyecto2.png" width="220">
+    <img src="./assets/proyecto_2.png" width="220">
   </a>
 
   <br><br>
