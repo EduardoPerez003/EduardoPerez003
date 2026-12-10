@@ -16,26 +16,24 @@ Me apasiona aprender y crear soluciones.
 <h2> 💻 Algunos proyectos:  </h2> 
 
 <div align="center">
-  <table border="0" cellpadding="0" cellspacing="0">
-    <tr>
-      <td align="center" style="padding: 10px 20px;">
-        <img src="./assets/proyecto_1.png" width="220">
-        <br><br>
-        <a href="https://github.com/EduardoPerez003/portfolio">
-          <img src="https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=white">
-        </a>
-      </td>
-      <td align="center" style="padding: 10px 20px;">
-        <img src="./assets/proyecto2.png" width="220">
-        <br><br>
-        <a href="https://github.com/EduardoPerez003/Shaker.IA">
-          <img src="https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=white">
-        </a>
-      </td>
-    </tr>
-  </table>
-</div>
 
+  <a href="https://github.com/EduardoPerez003/portfolio">
+    <img src="./assets/proyecto_1.png" width="220">
+  </a>&nbsp;&nbsp;
+  <a href="https://github.com/EduardoPerez003/Shaker.IA">
+    <img src="./assets/proyecto2.png" width="220">
+  </a>
+
+  <br><br>
+
+  <a href="https://github.com/EduardoPerez003/portfolio">
+    <img src="https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=white">
+  </a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  <a href="https://github.com/EduardoPerez003/Shaker.IA">
+    <img src="https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=white">
+  </a>
+
+</div>
 
 <h2> 🌐 Contacta conmigo </h2>
    <a href="https://github.com/EduardoPerez003">
