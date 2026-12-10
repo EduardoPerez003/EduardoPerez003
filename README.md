@@ -26,13 +26,6 @@ Me apasiona aprender y crear soluciones.
 
   <br><br>
 
-  <a href="https://github.com/EduardoPerez003/portfolio">
-    <img src="https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=white">
-  </a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-  <a href="https://github.com/EduardoPerez003/Shaker.IA">
-    <img src="https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=white">
-  </a>
-
 </div>
 
 <h2> 🌐 Contacta conmigo </h2>
