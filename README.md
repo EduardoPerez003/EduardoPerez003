@@ -24,8 +24,6 @@ Me apasiona aprender y crear soluciones.
     <img src="./assets/proyecto2.png" width="220">
   </a>
 
-  <br><br>
-
 </div>
 
 <h2> 🌐 Contacta conmigo </h2>
