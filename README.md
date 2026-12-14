@@ -1,6 +1,7 @@
-<h1 align="center"><b>Eduardo Perez </b> 👨🏻‍💻
+
+<h1 align="center">Eduardo Perez </b> 👨🏻‍💻
  
-<p align="center">🇬🇧 English · 🇪🇸 <a href="README.es.md">Español</a> · 🇫🇷 <a href="README.fr.md">Français</a></p> 
+<p align="center">🇬🇧 English · 🇪🇸 <a href="README.es.md">Español</a> · 🇫🇷 <a href="README.fr.md">Français</a></p>
 
 <h2> 😃 Sobre mi: </h2> 
 
