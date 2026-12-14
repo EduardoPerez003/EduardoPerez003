@@ -31,11 +31,15 @@ I'm passionate about learning and creating new solutions.
 </div>
 
 <h2> 🌐 Contact Me </h2>
-   <a href="https://github.com/EduardoPerez003">
+  <a href="https://github.com/EduardoPerez003">
     <img src="https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=white" />
   </a>
   <a href="https://www.linkedin.com/in/eduardoperezcarrillo/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+ <a href="https://mail.google.com/mail/?view=cm&to=epcz.2008%40gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
 
 
 
