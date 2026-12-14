@@ -1,4 +1,4 @@
-# Eduardo Perez 👨🏻‍💻
+ <h1 align="center">Eduardo Perez 👨🏻‍💻 </h1>
 
 <p align="center">
   <small>
