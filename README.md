@@ -1,7 +1,6 @@
 
 <h1 align="center">Eduardo Perez 👨🏻‍💻</h1>
 
-<p align="center">
   <small>
     🇬🇧 English · 🇪🇸 <a href="README.es.md">Español</a> · 🇫🇷 <a href="README.fr.md">Français</a>
   </small>
