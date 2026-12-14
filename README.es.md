@@ -2,7 +2,7 @@
 
 <p align="center">
   <small>
-    🇬🇧 English · 🇪🇸 <a href="README.es.md">Español</a> · 🇫🇷 <a href="README.fr.md">Français</a>
+  🇬🇧 <a href="README.md">English</a> · 🇪🇸 Español · 🇫🇷 <a href="README.fr.md">Français</a></p>
   </small>
 </p>
 
