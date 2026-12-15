@@ -15,6 +15,7 @@ I'm expanding my knowledge of **Programming and AI**, and I also work on project
 I'm passionate about learning and creating new solutions.
 
 <h2> 🎯 Learning: </h2>
+<p align="center">
  <img src="https://skillicons.dev/icons?i=windows,python,anaconda,html,linux,vscode,apple" />
 
 <h2> 💻 Some Projects: </h2> 
