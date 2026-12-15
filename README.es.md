@@ -22,13 +22,13 @@ Me apasiona aprender y crear soluciones.
 
 <div align="center">
 
-  <a href="https://github.com/EduardoPerez003/portfolio">
+ <a href="https://eduardoperez003.github.io/portfolio/">
     <img src="./assets/proyecto_1.png" width="220">
   </a>&nbsp;&nbsp;
-  <a href="https://github.com/EduardoPerez003/Shaker.IA">
+  <a href="https://eduardoperez003.github.io/Shaker.IA/es/">
     <img src="./assets/proyecto2.png" width="220">
   </a>&nbsp;&nbsp;
-   <a href="https://github.com/EduardoPerez003/DropFile">
+   <a href="https://eduardoperez003.github.io/DropFile/">
     <img src="./assets/proyecto5.png" width="220">
   </a>
 
