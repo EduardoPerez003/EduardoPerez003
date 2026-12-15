@@ -24,7 +24,7 @@ I'm passionate about learning and creating new solutions.
   <a href="https://eduardoperez003.github.io/portfolio/">
     <img src="./assets/proyecto_1.png" width="220">
   </a>&nbsp;&nbsp;
-  <a href="https://eduardoperez003.github.io/Shaker.IA/">
+  <a href="https://eduardoperez003.github.io/Shaker.IA/en/">
     <img src="./assets/proyecto2.png" width="220">
   </a>&nbsp;&nbsp;
    <a href="https://eduardoperez003.github.io/DropFile/">
