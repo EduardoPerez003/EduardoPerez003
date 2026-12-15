@@ -27,6 +27,9 @@ Me apasiona aprender y crear soluciones.
   </a>&nbsp;&nbsp;
   <a href="https://github.com/EduardoPerez003/Shaker.IA">
     <img src="./assets/proyecto2.png" width="220">
+  </a>&nbsp;&nbsp;
+   <a href="https://github.com/EduardoPerez003/DropFile">
+    <img src="./assets/proyecto5.png" width="220">
   </a>
 
 </div>
